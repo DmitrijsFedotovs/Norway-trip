@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trīs dienu sapņu ceļojuma plāns uz Oslo, Norvēģijā - apskates vietas, maršruts un budžets.">
+  <meta name="theme-color" content="#102b3f">
+  <title>Oslo - mans sapņu ceļojums uz Norvēģiju</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pāriet uz galveno saturu</a>
+
+  <header class="site-header">
+    <a class="brand" href="#sakums" aria-label="Uz sākumu">
+      <span class="brand__mark">N</span>
+      <span class="brand__text">ZIEMEĻU CEĻOJUMS<small>NORVĒĢIJA · OSLO</small></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Atvērt navigāciju" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Galvenā navigācija">
+      <a href="#sakums">Sākums</a>
+      <a href="#apskates-vietas">Apskates vietas</a>
+      <a href="#marsruts">Maršruts</a>
+      <a href="#budzets">Budžets</a>
+      <a href="#kontakti">Atsauksme</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="sakums">
+      <div class="hero__content">
+        <p class="eyebrow">MANS SAPŅU CEĻOJUMS · 3 DIENAS</p>
+        <h1>Atklāj <span>Oslo</span> - Norvēģijas sirdi</h1>
+        <p class="hero__description">Trīs dienas ziemeļu noskaņās: moderna arhitektūra, iespaidīgas skulptūras un stāsti par drosmīgiem polārpētniekiem.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#marsruts">Apskatīt maršrutu <span aria-hidden="true">↗</span></a>
+          <a class="button button--ghost" href="#budzets">Aprēķināt izmaksas</a>
+        </div>
+        <div class="hero__facts" aria-label="Ceļojuma pamatinformācija">
+          <div><strong>3</strong><span>dienas</span></div>
+          <div><strong>2</strong><span>naktis</span></div>
+          <div><strong>3</strong><span>galvenās vietas</span></div>
+        </div>
+      </div>
+      <figure class="hero__image-wrap">
+        <img class="hero__image" src="images/oslo-hero.jpg" alt="Oslo pilsēta un Oslo fjords" fetchpriority="high">
+        <figcaption class="image-credit"><a href="https://jennifereremeeva.com/8-hours-in-oslo/">Attēla avots</a></figcaption>
+      </figure>
+      <div class="hero__decoration" aria-hidden="true">OSLO</div>
+    </section>
+
+    <section class="intro section-shell" aria-labelledby="intro-title">
+      <div class="section-heading">
+        <p class="eyebrow">CEĻOJUMA IDEJA</p>
+        <h2 id="intro-title">Neliels ceļojums, daudz iespaidu</h2>
+      </div>
+      <p class="intro__text">Oslo ir pilsēta, kurā satiekas daba, māksla un mūsdienīga arhitektūra. Šajā ceļojumā es apmeklēšu trīs ievērojamas vietas, pārvietošos ar sabiedrisko transportu un iepazīšu Norvēģijas kultūru nesteidzīgā tempā.</p>
+      <div class="info-grid">
+        <article class="info-card"><span class="info-card__label">VALSTS</span><strong>Norvēģija</strong><span class="info-card__icon" aria-hidden="true">🇳🇴</span></article>
+        <article class="info-card"><span class="info-card__label">PILSĒTA</span><strong>Oslo</strong><span class="info-card__icon" aria-hidden="true">⌖</span></article>
+        <article class="info-card"><span class="info-card__label">ILGUMS</span><strong>3 dienas / 2 naktis</strong><span class="info-card__icon" aria-hidden="true">◷</span></article>
+        <article class="info-card"><span class="info-card__label">VALŪTA</span><strong>Norvēģijas krona (NOK)</strong><span class="info-card__icon" aria-hidden="true"> kr</span></article>
+      </div>
+    </section>
+
+    <section class="places section-shell" id="apskates-vietas" aria-labelledby="places-title">
+      <div class="section-heading section-heading--row">
+        <div>
+          <p class="eyebrow">KO APSKATĪT?</p>
+          <h2 id="places-title">Trīs īpašas vietas Oslo</h2>
+        </div>
+        <p class="section-heading__aside">Katra vieta atklāj citu pilsētas rakstura pusi.</p>
+      </div>
+
+      <div class="places-grid">
+        <article class="place-card" id="opera">
+          <div class="place-card__image">
+            <img src="images/opera-house.jpg" alt="Oslo Operas nama baltā marmora jumts pie fjorda" loading="lazy">
+            <span class="place-card__credit"><a href="https://en.wikipedia.org/wiki/Oslo_Opera_House">Attēla avots</a></span>
+            <span class="place-card__number">01</span>
+          </div>
+          <div class="place-card__body">
+            <p class="place-card__tag">ARHITEKTŪRA · BJØRVIKA</p>
+            <h3>Oslo Operas nams</h3>
+            <p>Operas nams ir viena no pilsētas atpazīstamākajām ēkām. Tā baltā, slīpā jumta virsma atgādina ledāja gabalu, kas paceļas no ūdens. Uz jumta var uzkāpt un apskatīt Oslo fjordu.</p>
+            <div class="fact-box"><strong>Interesants fakts</strong><p>Jumts ir veidots kā publiska pastaigu telpa, lai apmeklētāji varētu baudīt skatu uz fjordu un pilsētu.</p></div>
+            <p class="ticket-note"><strong>Biļete:</strong> jumta un publisko ārtelpu apskatei - bez maksas. Izrādēm un īpašām ekskursijām biļetes jāpārbauda atsevišķi.</p>
+            <a class="text-link" href="https://www.operaen.no/en/" target="_blank" rel="noopener noreferrer">Oficiālā tīmekļa vietne ↗</a>
+            <div class="mini-map">
+              <iframe title="Oslo Operas nama atrašanās vietas karte" src="https://www.google.com/maps?q=Oslo+Opera+House,+Oslo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card" id="vigeland">
+          <div class="place-card__image">
+            <img src="images/vigeland-park.jpg" alt="Vigelanda parka skulptūras Oslo" loading="lazy">
+            <span class="place-card__credit"><a href="https://www.nordicexperience.com/city-guide-post/washigton-post-take-gustav-vigeland-sculpture-park-must-see-oslo/">Attēla avots</a></span>
+            <span class="place-card__number">02</span>
+          </div>
+          <div class="place-card__body">
+            <p class="place-card__tag">MĀKSLA · FROGNER</p>
+            <h3>Vigelanda skulptūru parks</h3>
+            <p>Zaļš parks ar vairāk nekā 200 tēlnieka Gustava Vigelanda veidotām skulptūrām. Pastaigas laikā var apskatīt slaveno Monolītu, strūklaku un tiltu ar cilvēku figūrām.</p>
+            <div class="fact-box"><strong>Interesants fakts</strong><p>Visas parka skulptūras ir viena mākslinieka veidots kopīgs mākslas darbs. Parks ir atvērts visu diennakti.</p></div>
+            <p class="ticket-note"><strong>Biļete:</strong> ieeja parkā ir bez maksas.</p>
+            <a class="text-link" href="https://vigeland.museum.no/en/vigelandpark" target="_blank" rel="noopener noreferrer">Oficiālā tīmekļa vietne ↗</a>
+            <div class="mini-map">
+              <iframe title="Vigelanda skulptūru parka atrašanās vietas karte" src="https://www.google.com/maps?q=Vigeland+Sculpture+Park,+Oslo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card" id="fram">
+          <div class="place-card__image">
+            <img src="images/fram-museum.jpg" alt="Polārpētniecības kuģis Fram muzejā Oslo" loading="lazy">
+            <span class="place-card__credit"><a href="https://en.wikipedia.org/wiki/Fram_Museum">Attēla avots</a></span>
+            <span class="place-card__number">03</span>
+          </div>
+          <div class="place-card__body">
+            <p class="place-card__tag">VĒSTURE · BYGDØY</p>
+            <h3>Fram polārpētniecības muzejs</h3>
+            <p>Muzejā var iepazīt Norvēģijas polāro ekspedīciju vēsturi un apskatīt kuģi Fram, ar kuru pētnieki devās ceļojumos uz Arktiku un Antarktīdu.</p>
+            <div class="fact-box"><strong>Interesants fakts</strong><p>Muzeja centrālais eksponāts ir vēsturiskais kuģis Fram - apmeklētāji var ieiet kuģī un apskatīt tā interjeru.</p></div>
+            <p class="ticket-note"><strong>Biļete:</strong> pieaugušajiem 180 NOK; bērniem un studentiem 70 NOK saskaņā ar muzeja publicēto cenrādi.</p>
+            <a class="text-link" href="https://frammuseum.no/en/plan-your-visit/" target="_blank" rel="noopener noreferrer">Cenas un darba laiks ↗</a>
+            <div class="mini-map">
+              <iframe title="Fram muzeja atrašanās vietas karte" src="https://www.google.com/maps?q=Fram+Museum,+Oslo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="route section-shell" id="marsruts" aria-labelledby="route-title">
+      <div class="section-heading">
+        <p class="eyebrow">CEĻOJUMA PLĀNS</p>
+        <h2 id="route-title">Trīs dienas Oslo</h2>
+        <p class="section-heading__aside">Plāns ir veidots tā, lai katru dienu galvenā apskates vieta būtu ceļojuma centrā.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-item__day"><span>1. DIENA</span><strong>01</strong></div>
+          <div class="timeline-item__content">
+            <h3>Oslo centrs un Operas nams</h3>
+            <p>No rīta - ierašanās Oslo un iekārtošanās viesnīcā. Pēc tam pastaiga līdz Operas namam, uzkāpšana uz jumta un skats uz Oslo fjordu. Vakarā - pastaiga gar ostas promenādi.</p>
+            <span class="timeline-item__time">Galvenā vieta: Oslo Operas nams</span>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-item__day"><span>2. DIENA</span><strong>02</strong></div>
+          <div class="timeline-item__content">
+            <h3>Māksla un daba Vigelanda parkā</h3>
+            <p>Pēc brokastīm došanās uz Frogner rajonu. Visu dienas pirmo pusi veltīšu Vigelanda skulptūru parkam, apskatot Monolītu, strūklaku un slavenākās skulptūras. Pēcpusdienā - atpūta parkā un pilsētas iepazīšana.</p>
+            <span class="timeline-item__time">Galvenā vieta: Vigelanda skulptūru parks</span>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-item__day"><span>3. DIENA</span><strong>03</strong></div>
+          <div class="timeline-item__content">
+            <h3>Polārie piedzīvojumi Fram muzejā</h3>
+            <p>No rīta došanās uz Bygdøy pussalu. Fram muzejā iepazīšu polāro ekspedīciju vēsturi un apskatīšu vēsturisko kuģi. Pēc muzeja apmeklējuma - pusdienas un došanās mājup.</p>
+            <span class="timeline-item__time">Galvenā vieta: Fram muzejs</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="route-map">
+        <div class="route-map__heading">
+          <div><p class="eyebrow">INTERAKTĪVA KARTE</p><h3>Maršruts starp trim apskates vietām</h3></div>
+          <a class="text-link" href="https://www.google.com/maps/dir/Oslo+Opera+House,+Oslo/Vigeland+Sculpture+Park,+Oslo/Fram+Museum,+Oslo/" target="_blank" rel="noopener noreferrer">Atvērt Google Maps ↗</a>
+        </div>
+        <iframe title="Maršruts no Oslo Operas nama uz Vigelanda parku un Fram muzeju" src="https://www.google.com/maps?output=embed&saddr=Oslo+Opera+House,+Oslo&daddr=Vigeland+Sculpture+Park,+Oslo+to:Fram+Museum,+Oslo&dirflg=transit" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="map-note">Piezīme: maršrutu un transporta laikus pirms ceļojuma pārbaudīšu Google Maps vai Ruter lietotnē.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-shell gallery-layout">
+        <div class="gallery-copy">
+          <p class="eyebrow">CEĻOJUMA NOSKAŅA</p>
+          <h2 id="gallery-title">Oslo foto galerija</h2>
+          <div class="gallery-controls">
+            <button class="icon-button" id="gallery-prev" type="button" aria-label="Iepriekšējais attēls">←</button>
+            <span class="gallery-counter" id="gallery-counter" aria-live="polite">01 / 03</span>
+            <button class="icon-button" id="gallery-next" type="button" aria-label="Nākamais attēls">→</button>
+          </div>
+        </div>
+        <figure class="gallery-view">
+            <img
+                id="gallery-image"
+                src="images/gallery-museum.jpg"
+                alt="Skats uz Oslo fjordu no Operas nama jumta"
+                loading="lazy"
+            >
+            <figcaption id="gallery-caption">
+                Oslo fjords no Operas nama jumta.
+            </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="costs section-shell" id="budzets" aria-labelledby="costs-title">
+      <div class="section-heading">
+        <p class="eyebrow">CEĻOJUMA IZMAKSAS</p>
+        <h2 id="costs-title">Cik maksās mans ceļojums?</h2>
+        <p class="section-heading__aside">Cenas ir orientējošas un paredzētas plānošanai. Lidojuma biļetes nav iekļautas.</p>
+      </div>
+
+      <div class="cost-layout">
+        <div class="cost-table-wrap">
+          <h3>Plānotās izmaksas</h3>
+          <table class="cost-table">
+            <thead><tr><th scope="col">Izdevumi</th><th scope="col">Aptuvenā cena</th><th scope="col">Piezīme</th></tr></thead>
+            <tbody>
+              <tr><td>Anker Hotel, Storgata 55</td><td>ap 1 400 NOK / nakts</td><td>Aptuvena cena par numuru</td></tr>
+              <tr><td>Ēšana</td><td>450 NOK / dienā</td><td>Veikals un vienkāršas kafejnīcas</td></tr>
+              <tr><td>Sabiedriskais transports</td><td>137 NOK / 24 h</td><td>Pieaugušā biļete, 1. zona</td></tr>
+              <tr><td>Oslo Operas nams</td><td>0 NOK</td><td>Jumta apskate</td></tr>
+              <tr><td>Vigelanda parks</td><td>0 NOK</td><td>Bezmaksas ieeja</td></tr>
+              <tr><td>Fram muzejs</td><td>180 NOK</td><td>Pieaugušā biļete</td></tr>
+            </tbody>
+          </table>
+          <p class="table-note">Anker Hotel atrodas Storgata 55, netālu no pilsētas centra. 1 400 NOK par nakti ir tikai aptuvena plānošanas summa, nevis konkrēts piedāvājums. Viesnīcas noteikumi paredz, ka patstāvīgai reģistrācijai parasti jābūt vismaz 18 gadus vecam; šajā sapņu ceļojuma plānā nakšņošana paredzēta kopā ar pieaugušo. Ēšanas izmaksas arī ir aplēse. Ruter biļete neietver Bygdøy prāmi, tāpēc plānā uz muzeju paredzēts doties ar autobusu.</p>
+          <div class="official-links">
+            <a href="https://www.booking.com/hotel/no/anker-hotel.html" target="_blank" rel="noopener noreferrer">Anker Hotel informācija ↗</a>
+            <a href="https://ruter.no/en/about-our-tickets/ticket-prices" target="_blank" rel="noopener noreferrer">Ruter biļešu cenas ↗</a>
+            <a href="https://www.visitoslo.com/transport/in-oslo" target="_blank" rel="noopener noreferrer">Oslo sabiedriskais transports ↗</a>
+            <a href="https://frammuseum.no/en/plan-your-visit/" target="_blank" rel="noopener noreferrer">Fram muzeja cenas ↗</a>
+          </div>
+        </div>
+
+        <form class="calculator" id="budget-form">
+          <p class="eyebrow">INTERAKTĪVS RĪKS</p>
+          <h3>Izmaksu kalkulators</h3>
+          <p class="calculator__intro">Maini vērtības un aprēķini aptuveno ceļojuma budžetu.</p>
+          <div class="form-grid form-grid--two">
+            <div class="field"><label for="days">Dienu skaits</label><input id="days" name="days" type="number" min="1" max="30" value="3" required></div>
+            <div class="field"><label for="people">Ceļotāju skaits</label><input id="people" name="people" type="number" min="1" max="8" value="1" required></div>
+          </div>
+          <div class="field"><label for="hotel-cost">Anker Hotel par nakti (NOK / numurs)</label><input id="hotel-cost" name="hotelCost" type="number" min="0" max="100000" value="1400" required></div>
+          <div class="field"><label for="food-cost">Ēšana dienā (NOK / cilvēkam)</label><input id="food-cost" name="foodCost" type="number" min="0" max="10000" value="450" required></div>
+          <div class="field"><label for="transport-cost">Transports dienā (NOK / cilvēkam)</label><input id="transport-cost" name="transportCost" type="number" min="0" max="10000" value="137" required></div>
+          <div class="field"><label for="ticket-cost">Apskates biļetes (NOK / cilvēkam)</label><input id="ticket-cost" name="ticketCost" type="number" min="0" max="100000" value="70" required></div>
+          <button class="button button--primary button--full" type="submit">Aprēķināt budžetu</button>
+          <div class="budget-result" id="budget-result" aria-live="polite">
+            <span class="budget-result__label">Aptuvenās kopējās izmaksas</span>
+            <strong id="budget-total">4 631 NOK</strong>
+            <span id="budget-breakdown">Naktsmītne 2 800 · Ēšana 1 350 · Transports 411 · Biļetes 70 NOK</span>
+          </div>
+          <p class="calculator__note">Aprēķinā nakšu skaits ir par vienu mazāks nekā dienu skaits. Naktsmītnes cena tiek rēķināta par numuru, pārējās izmaksas - par katru ceļotāju.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="climate section-shell" aria-labelledby="climate-title">
+      <div class="climate__text">
+        <p class="eyebrow">LAIKAPSTĀKĻI UN GATAVOŠANĀS</p>
+        <h2 id="climate-title">Ko ņemt līdzi uz Oslo?</h2>
+        <p>Oslo klimats mainās atkarībā no gadalaika. Vasarā (jūnijā–augustā) temperatūra var būt aptuveni 11–25 °C, bet ziemā (decembrī–martā) — ap −15 līdz 5 °C. Iespējams lietus vai sniegs, tāpēc pirms brauciena jāpārbauda prognoze.</p>
+        <a class="text-link" href="https://www.uio.no/english/studies/international-students/before-arrival/packing-list/index.html" target="_blank" rel="noopener noreferrer">Informācija par Norvēģijas klimatu un apģērbu ↗</a>
+      </div>
+      <div class="packing-list">
+        <div class="packing-list__item"><span aria-hidden="true"></span><div><strong>Slāņains apģērbs</strong><p>Džemperis, silta jaka un ērts ikdienas apģērbs.</p></div></div>
+        <div class="packing-list__item"><span aria-hidden="true"></span><div><strong>Lietus aizsardzība</strong><p>Ūdensizturīga jaka vai lietusmētelis.</p></div></div>
+        <div class="packing-list__item"><span aria-hidden="true"></span><div><strong>Ērti apavi</strong><p>Apavi garām pastaigām; ziemā — silti un neslīdoši.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="kontakti" aria-labelledby="contact-title">
+      <div class="contact__intro">
+        <p class="eyebrow">DALIES AR DOMĀM</p>
+        <h2 id="contact-title">Kā tev patīk mans ceļojuma plāns?</h2>
+        <p>Atstāj atsauksmi vai ieteikumu. Pārbaudi, vai visi ievadītie dati ir pareizi!</p>
+        <div class="contact__sticker" aria-hidden="true">Tiekamies<br>Oslo! <span>✦</span></div>
+      </div>
+      <form class="feedback-form" id="feedback-form" novalidate>
+        <div class="field"><label for="visitor-name">Vārds</label><input id="visitor-name" name="name" type="text" minlength="2" maxlength="60" autocomplete="name" placeholder="Tavs vārds" required></div>
+        <div class="field"><label for="visitor-email">E-pasts</label><input id="visitor-email" name="email" type="email" maxlength="120" autocomplete="email" placeholder="vards@epasts.lv" required></div>
+        <div class="field"><label for="visitor-message">Atsauksme</label><textarea id="visitor-message" name="message" minlength="5" maxlength="1000" rows="4" placeholder="Ko tu ieteiktu apskatīt Oslo?" required></textarea></div>
+        <button class="button button--primary button--full" type="submit">
+          Pārbaudīt atsauksmi
+        </button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <a class="brand brand--footer" href="#sakums"><span class="brand__mark">N</span><span class="brand__text">ZIEMEĻU CEĻOJUMS<small>NORVĒĢIJA · OSLO</small></span></a>
+      <p>Mācību projekts “Mans sapņu ceļojums” · 2026</p>
+      <a href="#sakums">Uz sākumu ↑</a>
+    </div>
+    <p class="site-footer__sources">Informācijas avoti: <a href="https://www.visitoslo.com/" target="_blank" rel="noopener noreferrer">VisitOSLO</a>, <a href="https://ruter.no/" target="_blank" rel="noopener noreferrer">Ruter</a>, <a href="https://frammuseum.no/en/" target="_blank" rel="noopener noreferrer">Fram muzejs</a>, <a href="https://vigeland.museum.no/en/" target="_blank" rel="noopener noreferrer">Vigeland muzejs un parks</a>.</p>
+  </footer>
+</body>
+</html>
