@@ -56,37 +56,58 @@ if (galleryPrev && galleryNext) {
 const budgetForm = document.querySelector("#budget-form");
 const budgetTotal = document.querySelector("#budget-total");
 const budgetBreakdown = document.querySelector("#budget-breakdown");
-const numberFormat = new Intl.NumberFormat("lv-LV", { maximumFractionDigits: 0 });
+const budgetResult = document.querySelector("#budget-result");
+
+const numberFormat = new Intl.NumberFormat("lv-LV", {
+  maximumFractionDigits: 0
+});
+
 function readPositiveNumber(id, fallback, min, max) {
   const field = document.getElementById(id);
   const value = Number(field?.value);
+
   if (!Number.isFinite(value)) return fallback;
+
   return Math.min(Math.max(value, min), max);
 }
+
 function calculateBudget(event) {
-  if (event) event.preventDefault();
-  if (!budgetForm || !budgetTotal || !budgetBreakdown) return;
+  event.preventDefault();
+
+  if (!budgetForm || !budgetTotal || !budgetBreakdown || !budgetResult) {
+    return;
+  }
+
   const days = readPositiveNumber("days", 3, 1, 30);
   const people = readPositiveNumber("people", 1, 1, 8);
   const hotelPerNight = readPositiveNumber("hotel-cost", 1400, 0, 100000);
   const foodPerDay = readPositiveNumber("food-cost", 450, 0, 10000);
   const transportPerDay = readPositiveNumber("transport-cost", 137, 0, 10000);
   const ticketsPerPerson = readPositiveNumber("ticket-cost", 70, 0, 100000);
+
   const nights = Math.max(days - 1, 0);
+
   const accommodation = nights * hotelPerNight;
   const food = days * people * foodPerDay;
   const transport = days * people * transportPerDay;
   const tickets = people * ticketsPerPerson;
+
   const total = accommodation + food + transport + tickets;
+
   budgetTotal.textContent = `${numberFormat.format(total)} NOK`;
-  budgetBreakdown.textContent = `Naktsmītne ${numberFormat.format(accommodation)} · Ēšana ${numberFormat.format(food)} · Transports ${numberFormat.format(transport)} · Biļetes ${numberFormat.format(tickets)} NOK`;
+
+  budgetBreakdown.textContent =
+    `Naktsmītne ${numberFormat.format(accommodation)} · ` +
+    `Ēšana ${numberFormat.format(food)} · ` +
+    `Transports ${numberFormat.format(transport)} · ` +
+    `Biļetes ${numberFormat.format(tickets)} NOK`;
+
+  // Parāda rezultātu tikai pēc pogas nospiešanas
+  budgetResult.style.display = "";
 }
+
 if (budgetForm) {
   budgetForm.addEventListener("submit", calculateBudget);
-  budgetForm.querySelectorAll("input").forEach((input) => {
-    input.addEventListener("input", calculateBudget);
-  });
-  calculateBudget();
 }
 const feedbackForm = document.querySelector("#feedback-form");
 const formStatus = document.querySelector("#form-status");
