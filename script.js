@@ -102,7 +102,6 @@ function calculateBudget(event) {
     `Transports ${numberFormat.format(transport)} · ` +
     `Biļetes ${numberFormat.format(tickets)} NOK`;
 
-  // Parāda rezultātu tikai pēc pogas nospiešanas
   budgetResult.style.display = "";
 }
 
