@@ -22,15 +22,15 @@ Ziemeļu ceļojums - Norvēģija, Oslo
 
 ### 1. Sākumlapa
 
-![Sākumlapa](images/ekrans1.jpg)
+![Sākumlapa](images/screenshot1.png)
 
 ### 2. Apskates vietas
 
-![Apskates vietas](images/ekrans2.jpg)
+![Apskates vietas](images/screenshot2.png)
 
 ### 3. Izmaksu kalkulators
 
-![Kalkulators un atsauksmju forma](images/ekrans3.jpg)
+![Kalkulators un atsauksmju forma](images/screenshot3.png)
 
 ## Izmantotās tehnoloģijas
 
