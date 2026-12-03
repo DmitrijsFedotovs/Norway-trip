@@ -28,7 +28,7 @@ Ziemeļu ceļojums - Norvēģija, Oslo
 
 ![Apskates vietas](images/ekrans2.jpg)
 
-### 3. Izmaksu kalkulators un atsauksmju forma
+### 3. Izmaksu kalkulators
 
 ![Kalkulators un atsauksmju forma](images/ekrans3.jpg)
 
